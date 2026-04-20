@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: url("bg.png") no-repeat center center/cover;
+    color: white;
+}
+
+/* DARK OVERLAY */
+.overlay {
+    background: rgba(10, 20, 40, 0.85);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 90px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    margin: 5px;
+    font-size: 32px;
+}
+
+.subtitle {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    margin: 15px;
+    padding: 25px;
+    width: 420px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+}
+
+/* BUTTON */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #00c9ff, #92fe9d);
+    color: black;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #00c9ff;
+}
+
+/* STATUS */
+#status {
+    font-size: 26px;
+    margin-top: 10px;
+}
+
+/* LOG BOX */
+#logs {
+    text-align: left;
+    max-height: 220px;
+    overflow-y: auto;
+    background: rgba(0,0,0,0.8);
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-size: 13px;
+    white-space: pre-wrap;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #aaa;
+    text-align: center;
+}

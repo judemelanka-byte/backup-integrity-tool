@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Backup Integrity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="overlay">
+
+    <!-- HEADER -->
+    <div class="header">
+        <img src="logo.png" class="logo">
+        <h1>Backup Integrity Dashboard</h1>
+        <p class="subtitle">Cyber Security Monitoring System</p>
+    </div>
+
+    <!-- STATUS CARD -->
+    <div class="card">
+        <h2>Status</h2>
+        <p id="status">Waiting...</p>
+        <button onclick="runTest()">Run Backup Test</button>
+    </div>
+
+    <!-- LOGS + HASHES -->
+    <div class="card">
+        <h2>Logs & File Integrity (SHA256)</h2>
+        <button onclick="loadLogs()">Refresh Logs</button>
+        <pre id="logs">No data yet...</pre>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 All Rights Reserved</p>
+        <p>
+            Developed by<br>
+            <strong>P.A. Jude Melanka Perera</strong> & 
+            <strong>Dulani Anya</strong><br>
+            Cyber Security Undergraduates - SLIIT
+        </p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
